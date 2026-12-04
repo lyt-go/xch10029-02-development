@@ -31,6 +31,7 @@ const navItems = [
   { label: "疏散演练", path: "/evacuation_drill" },
   { label: "预警发布", path: "/early_warning" },
   { label: "避让搬迁", path: "/relocate_record" },
+  { label: "搬迁到达·交班清册", path: "/relocation-desk" },
   { label: "地质调查", path: "/geology_survey" },
   { label: "专家评审", path: "/expert_review" },
   { label: "工程治理", path: "/engineering_treat" },

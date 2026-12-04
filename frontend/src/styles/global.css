@@ -251,3 +251,18 @@ h2 {
     max-height: 90dvh;
   }
 }
+
+/* 路由链接复用按钮样式时，去掉下划线并与原生按钮对齐 */
+a.btn {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.2;
+}
+.page-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}

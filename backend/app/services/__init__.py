@@ -20,6 +20,14 @@ from app.services.drone_survey import DroneSurveyService
 from app.services.satellite_insar import SatelliteInsarService
 from app.services.public_education import PublicEducationService
 from app.services.duty_schedule import DutyScheduleService
+from app.services.desk_collections import (
+    DeskBatchService,
+    DeskHandoverService,
+    DeskHouseholdService,
+    DeskReceiptService,
+    DeskSiteService,
+    DeskTransferService,
+)
 
 SERVICES: dict[str, BaseModuleService] = {
     "hazard_point": HazardPointService(),
@@ -40,6 +48,13 @@ SERVICES: dict[str, BaseModuleService] = {
     "satellite_insar": SatelliteInsarService(),
     "public_education": PublicEducationService(),
     "duty_schedule": DutyScheduleService(),
+    # 分户到达交班台内部台账的通用资源适配（核心规则走 relocation_desk 专用路由）
+    "desk_site": DeskSiteService(),
+    "desk_batch": DeskBatchService(),
+    "desk_household": DeskHouseholdService(),
+    "desk_receipt": DeskReceiptService(),
+    "desk_transfer": DeskTransferService(),
+    "desk_handover": DeskHandoverService(),
 }
 
 

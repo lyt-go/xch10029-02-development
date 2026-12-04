@@ -6,6 +6,14 @@
         <p class="page-desc">{{ meta.desc }}</p>
       </div>
       <div class="page-actions">
+        <RouterLink
+          v-if="meta.key === 'relocate_record'"
+          class="btn primary"
+          data-testid="open-relocation-desk"
+          to="/relocation-desk"
+        >
+          分户到达与缺口交班台
+        </RouterLink>
         <button class="btn primary" data-testid="open-create" type="button" @click="openCreate">
           登记{{ meta.entity }}
         </button>
